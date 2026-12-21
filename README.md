@@ -3,13 +3,13 @@
 **来源标签 / Source label: Muse**
 **作者 Mutu / githubdulong，由 Muse 生成 / Generated with Muse**
 
-20 种不同风格形象（每种只做原色一种），共 **48 个主题**：毛茸茸（Muse 初始化形象 Jolly）
-与 MuTu 墨镜机器人各全套 6 种动作，其余 18 种形象各 2 种动作（瞌睡呼吸 + 迪斯科转转）。
+20 种不同风格形象（每种只做原色一种），共 **76 个主题**：毛茸茸（Muse 初始化形象 Jolly）
+与 MuTu 墨镜机器人各 20 种动作（原 6 种 + 逐帧肢体新动作 14 种：招手、跳舞、走路、打字、睡觉、跳跃转圈、钓鱼、太空、玩电脑及各自场景动作），其余 18 种形象各 2 种动作（瞌睡呼吸 + 迪斯科转转）。
 每个主题为透明底、全身不裁切的原生动画 APNG（480×480、24 帧、循环播放，兼容 ImageIO 逐帧播放），
 主体带真实位移 / 缩放 / 摇摆运动并叠加动画元素（Zzz、闪电、音符、爱心、雪花、星光、彩纸），
 另附透明 poster 预览图。单文件约 0.45–1.18 MB。
 
-20 different character styles (one original colorway each), **48 themes** in total:
+20 different character styles (one original colorway each), **76 themes** in total:
 Jolly (the fluffy Muse starter character) and the MuTu robot each get the full
 6-motion set; the other 18 characters get 2 motions each (Sleepy Breathe + Disco Twirl).
 Each theme is a transparent, full-body, native animated APNG (480×480, 24 frames,
@@ -37,7 +37,7 @@ and a transparent poster preview. Each file is roughly 0.45–1.18 MB.
 | 雪花星光 | Snowy Starlight | 漂浮 + 雪花星光（毛茸茸/MuTu）/ gentle float with snow and starlight (Jolly/MuTu) |
 | 迪斯科转转 | Disco Twirl | 旋转摇摆 + 彩纸星光 / twirling sway with confetti and sparkles |
 
-## 主题列表 / Theme catalog (48)
+## 主题列表 / Theme catalog (76)
 
 | 预览 / Preview | ID | 中文名 | English |
 |---|---|---|---|
@@ -121,3 +121,31 @@ Licensed under CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike).
 Author: Mutu / githubdulong, generated with Muse.
 
 详见 [LICENSE](LICENSE)。/ See [LICENSE](LICENSE) for details.
+| <img src="posters/jolly-computer.png" width="72" alt="Jolly Computer"> | `jolly-computer` | 毛茸茸·玩电脑 | Jolly Computer |
+| <img src="posters/jolly-cooking.png" width="72" alt="Jolly Cooking"> | `jolly-cooking` | 毛茸茸·做饭 | Jolly Cooking |
+| <img src="posters/jolly-dance-kick.png" width="72" alt="Jolly Dance Kick"> | `jolly-dance-kick` | 毛茸茸·跳舞 | Jolly Dance Kick |
+| <img src="posters/jolly-fishing.png" width="72" alt="Jolly Fishing"> | `jolly-fishing` | 毛茸茸·钓鱼 | Jolly Fishing |
+| <img src="posters/jolly-guitar.png" width="72" alt="Jolly Guitar"> | `jolly-guitar` | 毛茸茸·弹吉他 | Jolly Guitar |
+| <img src="posters/jolly-jump-spin.png" width="72" alt="Jolly Jump Spin"> | `jolly-jump-spin` | 毛茸茸·跳跃转圈 | Jolly Jump Spin |
+| <img src="posters/jolly-painting.png" width="72" alt="Jolly Painting"> | `jolly-painting` | 毛茸茸·画画 | Jolly Painting |
+| <img src="posters/jolly-reading.png" width="72" alt="Jolly Reading"> | `jolly-reading` | 毛茸茸·读书 | Jolly Reading |
+| <img src="posters/jolly-skate.png" width="72" alt="Jolly Skateboard"> | `jolly-skate` | 毛茸茸·滑板 | Jolly Skateboard |
+| <img src="posters/jolly-sleep.png" width="72" alt="Jolly Sleep"> | `jolly-sleep` | 毛茸茸·睡觉 | Jolly Sleep |
+| <img src="posters/jolly-space.png" width="72" alt="Jolly Space"> | `jolly-space` | 毛茸茸·太空 | Jolly Space |
+| <img src="posters/jolly-typing.png" width="72" alt="Jolly Typing"> | `jolly-typing` | 毛茸茸·打字 | Jolly Typing |
+| <img src="posters/jolly-walk.png" width="72" alt="Jolly Walk"> | `jolly-walk` | 毛茸茸·走路 | Jolly Walk |
+| <img src="posters/jolly-wave-hello.png" width="72" alt="Jolly Wave Hello"> | `jolly-wave-hello` | 毛茸茸·招手 | Jolly Wave Hello |
+| <img src="posters/mutu-coffee.png" width="72" alt="MuTu Robot Coffee"> | `mutu-coffee` | MuTu机器人·喝咖啡 | MuTu Robot Coffee |
+| <img src="posters/mutu-computer.png" width="72" alt="MuTu Robot Computer"> | `mutu-computer` | MuTu机器人·玩电脑 | MuTu Robot Computer |
+| <img src="posters/mutu-dj.png" width="72" alt="MuTu Robot DJ"> | `mutu-dj` | MuTu机器人·打碟 | MuTu Robot DJ |
+| <img src="posters/mutu-fishing.png" width="72" alt="MuTu Robot Fishing"> | `mutu-fishing` | MuTu机器人·钓鱼 | MuTu Robot Fishing |
+| <img src="posters/mutu-gaming.png" width="72" alt="MuTu Robot Gaming"> | `mutu-gaming` | MuTu机器人·打游戏 | MuTu Robot Gaming |
+| <img src="posters/mutu-jump-spin.png" width="72" alt="MuTu Robot Jump Spin"> | `mutu-jump-spin` | MuTu机器人·跳跃转圈 | MuTu Robot Jump Spin |
+| <img src="posters/mutu-kite.png" width="72" alt="MuTu Robot Kite Flying"> | `mutu-kite` | MuTu机器人·放风筝 | MuTu Robot Kite Flying |
+| <img src="posters/mutu-robot-dance.png" width="72" alt="MuTu Robot Robot Dance"> | `mutu-robot-dance` | MuTu机器人·机器人舞 | MuTu Robot Robot Dance |
+| <img src="posters/mutu-sleep.png" width="72" alt="MuTu Robot Sleep"> | `mutu-sleep` | MuTu机器人·睡觉 | MuTu Robot Sleep |
+| <img src="posters/mutu-space.png" width="72" alt="MuTu Robot Space"> | `mutu-space` | MuTu机器人·太空 | MuTu Robot Space |
+| <img src="posters/mutu-surf.png" width="72" alt="MuTu Robot Surfing"> | `mutu-surf` | MuTu机器人·冲浪 | MuTu Robot Surfing |
+| <img src="posters/mutu-typing.png" width="72" alt="MuTu Robot Typing"> | `mutu-typing` | MuTu机器人·打字 | MuTu Robot Typing |
+| <img src="posters/mutu-walk.png" width="72" alt="MuTu Robot Walk"> | `mutu-walk` | MuTu机器人·走路 | MuTu Robot Walk |
+| <img src="posters/mutu-wave-hello.png" width="72" alt="MuTu Robot Wave Hello"> | `mutu-wave-hello` | MuTu机器人·招手 | MuTu Robot Wave Hello |
