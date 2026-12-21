@@ -5,15 +5,14 @@
 
 20 种不同风格形象（每种只做原色一种），共 **76 个主题**：毛茸茸（Muse 初始化形象 Jolly）
 与 MuTu 墨镜机器人各 20 种动作（原 6 种 + 逐帧肢体新动作 14 种：招手、跳舞、走路、打字、睡觉、跳跃转圈、钓鱼、太空、玩电脑及各自场景动作），其余 18 种形象各 2 种动作（瞌睡呼吸 + 迪斯科转转）。
-每个主题为透明底、全身不裁切的原生动画 APNG（480×480、24 帧、循环播放，兼容 ImageIO 逐帧播放），
+原 48 个为透明 APNG（480×480、24 帧）；毛茸茸/MuTu 新增 28 个逐帧肢体动作为透明动画 WebP（640×640、57–58 帧、约 5 秒循环，鲸鱼娘式基线对齐，兼容 ImageIO 逐帧播放），
 主体带真实位移 / 缩放 / 摇摆运动并叠加动画元素（Zzz、闪电、音符、爱心、雪花、星光、彩纸），
 另附透明 poster 预览图。单文件约 0.45–1.18 MB。
 
 20 different character styles (one original colorway each), **76 themes** in total:
 Jolly (the fluffy Muse starter character) and the MuTu robot each get the full
 6-motion set; the other 18 characters get 2 motions each (Sleepy Breathe + Disco Twirl).
-Each theme is a transparent, full-body, native animated APNG (480×480, 24 frames,
-looping, ImageIO-compatible) with real body motion plus animated elements,
+The original 48 are transparent APNGs (480x480, 24 frames); the 28 new Jolly/MuTu limb animations are transparent animated WebP (640x640, 57-58 frames, ~5s loop, baseline-aligned, ImageIO-compatible),
 and a transparent poster preview. Each file is roughly 0.45–1.18 MB.
 
 ![20 种风格预览 / 20 styles](contact-sheet.png)
@@ -94,22 +93,21 @@ and a transparent poster preview. Each file is roughly 0.45–1.18 MB.
 
 - `catalog.json`：主题目录数组，每项含 `id`、`title`、`titleEn`、`meta`、`file`、`url`、`poster`。
   `url` / `poster` 指向 GitHub raw 地址，可直接作为主题源导入。
-- `themes/<id>.apng`：透明动画主题本体（480×480、24 帧、循环）。
+- `themes/<id>.apng` / `themes/<id>.webp`：透明动画主题本体（原 48 个 APNG；新增 28 个 WebP 约 5 秒循环）。
 - `posters/<id>.png`：透明预览图（480×480）。
 - `contact-sheet.png`：20 种风格拼图总览；`preview-jolly-mutu.png`：毛茸茸 + MuTu 全套动作预览。
 - `scripts/generate_diverse_themes.py`：多元形象生成脚本（Python + Pillow）。
 
 `catalog.json` is an array of themes with `id`, `title`, `titleEn`, `meta`,
 `file`, `url`, and `poster`; `url` / `poster` point to GitHub raw URLs and can
-be imported directly as a theme source. `themes/<id>.apng` is the transparent
-animated theme (480×480, 24 frames, looping); `posters/<id>.png` is the
+be imported directly as a theme source. `themes/<id>.apng` / `themes/<id>.webp` is the transparent animated theme; `posters/<id>.png` is the
 transparent preview.
 
 ## 规格 / Specs
 
-- 画布 / Canvas: 480×480，透明底 / transparent background，全身不裁切 / full body, no cropping
-- 动画 / Animation: APNG 原生多帧，24 帧循环，帧间隔 70–110 ms / native APNG, 24-frame loop, 70–110 ms per frame
-- 体积 / Size: 单文件约 0.45–1.18 MB / ~0.45–1.18 MB each
+- 画布 / Canvas: 480×480（新增 28 个 640×640），透明底 / transparent background，全身不裁切 / full body, no cropping
+- 动画 / Animation: 原 48 个 APNG 24 帧；新增 28 个 WebP 57–58 帧约 5 秒循环 / original 48 APNG 24 frames; 28 new WebP 57-58 frames ~5s loop
+- 体积 / Size: 单文件约 0.45–3.2 MB / ~0.45-3.2 MB each
 - 兼容 / Compatibility: ImageIO 逐帧播放 / ImageIO frame-by-frame playback
 
 ## 许可 / License
